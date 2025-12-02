@@ -1,0 +1,5 @@
+streamlit
+pandas
+openpyxl
+openai
+elasticsearch==8.12.0
